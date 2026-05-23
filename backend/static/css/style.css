@@ -1,0 +1,7 @@
+/* Custom styles ici si besoin */
+.task-item {
+    transition: all 0.2s ease;
+}
+.task-item:hover {
+    transform: translateX(4px);
+}
